@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- Title and SEO -->
+  <title>Poemedian Krushnendu Hota | Odisha's Poemedian</title>
+  <meta name="description"
+    content="Official website of Krushnendu Hota, Odisha's popular poemedian. Watch videos, read poems, see show dates and book a live show." />
+  <meta name="author" content="Krushnendu Hota" />
+  <meta name="theme-color" content="#1d4ed8" />
+
+  <!-- Favicon (logo.png must be inside the /public folder) -->
+  <link rel="icon" type="image/png" href="/logo.png" />
+  <link rel="apple-touch-icon" href="/logo.png" />
+
+  <!-- Social sharing preview (WhatsApp, Facebook, Instagram, X) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Poemedian Krushnendu Hota" />
+  <meta property="og:description" content="Odisha's popular poemedian. Videos, poems and live shows." />
+  <meta property="og:image" content="/logo.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Odia font for the scrolling strip -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Oriya:wght@600&display=swap" rel="stylesheet" />
+
+  <!-- Smooth scrolling for navbar links, with space left for the fixed navbar -->
+  <style>
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 120px;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div id="root"></div>
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+
+</html>
