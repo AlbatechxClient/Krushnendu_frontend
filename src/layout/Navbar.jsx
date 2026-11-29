@@ -200,7 +200,7 @@ const Navbar = () => {
               <span className='relative flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-600 to-blue-900 p-[2.5px] shadow-md shadow-blue-600/30 transition-transform duration-300 group-hover:scale-105 sm:h-12 sm:w-12'>
                 <img
                   src={LOGO_SRC}
-                  alt='Poemedian Krush logo'
+                  alt='Pomedian Krush logo'
                   className='h-full w-full rounded-full border-2 border-white bg-black object-cover'
                 />
               </span>
@@ -211,7 +211,7 @@ const Navbar = () => {
                 </span>
 
                 <span className='text-[11px] font-medium text-slate-500 sm:text-xs'>
-                  Poemedian from Odisha
+                  Pomedian from Odisha
                 </span>
               </span>
             </Link>

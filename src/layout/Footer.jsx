@@ -1,22 +1,22 @@
 import { useId } from 'react'
+import { Link } from 'react-router-dom'
 
 // Put logo.png inside your /public folder
 const LOGO_SRC = '/logo.png'
 
 const PHONE_DISPLAY = '+91 93377 39252'
 const PHONE_LINK = 'tel:+919337739252'
-const WHATSAPP_LINK =
-  'https://wa.me/919337739252?text=Namaskar%20Krushnendu%2C%20I%20want%20to%20know%20about%20a%20show.'
+const WHATSAPP_LINK = `https://wa.me/919337739252?text=${encodeURIComponent(
+  "Hello Krushnendu! We would love to collaborate with you for an event or promotional project. Let's connect!"
+)}`
 const EMAIL = 'krushnenduhota9938@gmail.com'
 
 const QUICK_LINKS = [
-  { label: 'Home', href: '#home' },
-  { label: 'About', href: '#about' },
-  { label: 'Shows', href: '#shows' },
-  { label: 'Poems', href: '#poems' },
-  { label: 'Videos', href: '#videos' },
-  { label: 'Gallery', href: '#gallery' },
-  { label: 'Contact', href: '#contact' }
+  { label: 'Home', href: '/' },
+  { label: 'Interviews', href: '/interviews' },
+  { label: 'Music', href: '/music' },
+  { label: 'Gallery', href: '/gallery' },
+  { label: 'Contact', href: '/contact' }
 ]
 
 /* ---------- Original brand logos ---------- */
@@ -203,12 +203,12 @@ const Footer = () => {
             <a
               href='#home'
               className={`inline-flex items-center gap-3 rounded-full ${focusRing}`}
-              aria-label='Poemedian Krushnendu Hota, home'
+              aria-label='Pomedian Krushnendu Hota, home'
             >
               <span className='flex h-14 w-14 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-blue-500 to-blue-800 p-[2.5px]'>
                 <img
                   src={LOGO_SRC}
-                  alt='Poemedian Krush logo'
+                  alt='Pomedian Krush logo'
                   className='h-full w-full rounded-full border-2 border-black bg-black object-cover'
                 />
               </span>
@@ -217,7 +217,7 @@ const Footer = () => {
                   Krushnendu <span className='text-blue-400'>Hota</span>
                 </span>
                 <span className='text-sm text-white/60'>
-                  Poemedian from Odisha
+                  Pomedian from Odisha
                 </span>
               </span>
             </a>
@@ -245,17 +245,20 @@ const Footer = () => {
           </div>
 
           {/* Quick links */}
+
+          {/* Quick links */}
           <nav aria-label='Footer navigation' className='lg:col-span-3'>
             <h3 className='text-base font-bold text-white'>Quick links</h3>
+
             <ul className='mt-5 grid grid-cols-2 gap-x-6 gap-y-3 sm:grid-cols-3 lg:grid-cols-1'>
               {QUICK_LINKS.map(link => (
                 <li key={link.href}>
-                  <a
-                    href={link.href}
+                  <Link
+                    to={link.href}
                     className={`rounded text-sm text-white/70 transition hover:text-blue-400 ${focusRing}`}
                   >
                     {link.label}
-                  </a>
+                  </Link>
                 </li>
               ))}
             </ul>
@@ -322,7 +325,7 @@ const Footer = () => {
         {/* Bottom bar */}
         <div className='flex flex-col items-center justify-between gap-4 border-t border-white/15 py-6 text-center sm:flex-row sm:text-left'>
           <p className='text-sm text-white/60'>
-            &copy; {year} Krushnendu Hota. All rights reserved.
+            &copy; {year} AlbaTechX. All rights reserved.
           </p>
           <button
             type='button'

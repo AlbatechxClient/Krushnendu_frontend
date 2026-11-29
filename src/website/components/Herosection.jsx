@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
 
 // Put logo.png inside your /public folder
 const LOGO_SRC = '/logo.png'
@@ -10,8 +11,9 @@ const HERO_VIDEO_MP4 = '/hero.mp4'
 const HERO_VIDEO_WEBM = '' // optional, for example '/hero.webm'
 const HERO_POSTER = '' // optional image shown while loading, for example '/hero-poster.jpg'
 
-const WHATSAPP_LINK =
-  'https://wa.me/919337739252?text=Namaskar%20Krushnendu%2C%20I%20want%20to%20know%20about%20a%20show.'
+const WHATSAPP_LINK = `https://wa.me/919337739252?text=${encodeURIComponent(
+  "Hello Krushnendu! We would love to collaborate with you for an event or promotional project. Let's connect!"
+)}`
 
 const EVENT_TYPES = [
   'Live shows',
@@ -137,28 +139,30 @@ const Herosection = () => {
               fontFamily: "'Noto Sans Oriya', 'Kalinga', system-ui, sans-serif"
             }}
           >
-            ହସ ଓ କବିତା
+            ଶବ୍ଦରୁ କବିତା, କବିତାରୁ ହସ
           </p>
 
           <h1 className='mt-3 text-5xl font-extrabold leading-[1.05] tracking-tight sm:text-6xl lg:text-7xl'>
-            Poetry with
-            <br />a punchline.
+            Give him a word
+            <br />
+            get a poetry !
           </h1>
 
           <p className='mx-auto mt-6 max-w-xl text-base leading-relaxed text-white/75 sm:text-lg lg:mx-0'>
-            Krushnendu Hota is a poemedian from Odisha. He mixes stand-up and
+            Krushnendu Hota is a Pomedian from Odisha. He mixes stand-up and
             poetry on stage, so you laugh first and think about it on the way
             home.
           </p>
 
           <div className='mt-9 flex flex-col items-stretch gap-3 sm:flex-row sm:justify-center lg:justify-start'>
-            <a
-              href='#videos'
+            <Link
+              to='/interviews'
               className={`inline-flex items-center justify-center gap-2 rounded-full bg-blue-600 px-7 py-3.5 text-base font-bold text-white shadow-lg shadow-blue-600/40 transition duration-200 hover:bg-white hover:text-black active:scale-95 ${focusRing}`}
             >
               <PlayIcon />
               Watch videos
-            </a>
+            </Link>
+
             <a
               href={WHATSAPP_LINK}
               target='_blank'
@@ -190,12 +194,11 @@ const Herosection = () => {
           <div className='relative -rotate-2 overflow-hidden rounded-[2rem] border-4 border-white bg-black shadow-2xl shadow-blue-600/40'>
             <img
               src={LOGO_SRC}
-              alt='Poemedian Krush, Krushnendu Hota performing on stage with a microphone'
+              alt='Pomedian Krush, Krushnendu Hota performing on stage with a microphone'
               className='aspect-square w-full object-cover'
               fetchpriority='high'
             />
           </div>
-
         </div>
       </div>
 

@@ -81,8 +81,9 @@ const LineIcon = ({ children, className = 'h-5 w-5' }) => (
 
 const PHONE_DISPLAY = '+91 93377 39252'
 const PHONE_LINK = 'tel:+919337739252'
-const WHATSAPP_LINK =
-  'https://wa.me/919337739252?text=Namaskar%20Krushnendu%2C%20I%20want%20to%20talk%20about%20a%20brand%20collaboration.'
+const WHATSAPP_LINK = `https://wa.me/919337739252?text=${encodeURIComponent(
+  "Hello Krushnendu! We would love to collaborate with you for an event or promotional project. Let's connect!"
+)}`
 const EMAIL = 'krushnenduhota9938@gmail.com'
 
 const STEPS = [
